@@ -41,7 +41,7 @@ watchEffect(() => {
   }
 
   images.value = Object.keys(galleries[type].paths).map((path) => {
-    return path.replace('../../public', '')
+    return path.replace('../../public', '/imgapp')
   })
   console.log(images.value)
 })
